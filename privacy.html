@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Privacy policy for sked — share your class week with people you choose." />
+    <title>Privacy Policy — sked</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">sked</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html" >home</a>
+        <a href="privacy.html" aria-current="page">privacy</a>
+        <a href="support.html" >support</a>
+        <a href="delete-account.html" >delete account</a>
+      </nav>
+    </header>
+
+    <main>
+      <article class="card prose">
+        <h1 class="page-title">privacy policy</h1>
+        <p class="lead">Last updated: December 20, 2026</p>
+
+        <p>
+          sked ("we", "our", or "the app") helps you share your class schedule with people you
+          choose and see when each other is free. Older versions of sked used groups; this policy
+          explains what the app, the sked tasks and sked quizzes apps, and our family of schedules
+          collect, why, and your choices.
+        </p>
+
+        <h2>What we collect</h2>
+        <ul>
+          <li>
+            <strong>Account info</strong> — When you sign in with Google or Apple, we receive your
+            user ID and email address from that provider. Your sked account is handled by Supabase
+            Auth. If an older sked account uses the same email, we may claim its old sked data for you.
+          </li>
+          <li>
+            <strong>Profile info</strong> — Your display name, your @handle, and your profile
+            photo/sticker if you add one. Course or what you do, purpose, and timezone are optional.
+          </li>
+          <li>
+            <strong>Schedule and people content</strong> — Your personal class blocks (subject,
+            room, days, times), free/busy time derived from them, people you add by exact @handle,
+            pending and accepted connections, your per-person sharing choices (Hidden, Busy, Subject,
+            or Subject + room), and whether you hide someone's week on your device.
+          </li>
+          <li>
+            <strong>Older group-version content</strong> — If you came from an older sked version or
+            still use a group build, that data can include groups and memberships, shared blocks,
+            group to-dos and reminders, group events and notes, subject folders, quiz rounds, and
+            nudges. Group data stays in InstantDB and may be copied into your account when you sign up.
+          </li>
+          <li>
+            <strong>Calendar access</strong> — If you turn on calendar sync, sked writes your classes
+            into a calendar on your iPhone so they appear in Apple Calendar, or in Google Calendar
+            when that account is on your phone. Calendar access is used on your device only. We only
+            update or remove events that sked created, and calendar contents are not sent to our
+            servers.
+          </li>
+          <li>
+            <strong>Pro</strong> — If you buy sked Pro on iOS, we store a Pro flag on your profile.
+            Purchases go through Apple and RevenueCat. We do not receive your card details.
+          </li>
+          <li>
+            <strong>Push token</strong> — If you allow notifications, we store a push token so we can
+            send alerts. Notification text may include the reminder you asked for.
+          </li>
+          <li>
+            <strong>Task and quiz content</strong> — Tasks, due dates, subject tags, reviewers, quiz
+            questions, answers, and results you create in sked tasks or sked quizzes.
+          </li>
+          <li>
+            <strong>Analytics</strong> — We use PostHog to record app opens, sign-up, onboarding
+            complete, and other core actions. PostHog uses an anonymous ID and may process technical
+            request data (such as IP address) under its own policies; we configure it without
+            IP-based location enrichment.
+          </li>
+          <li>
+            <strong>Crash and performance</strong> — Older group-version builds may send crash and
+            performance data to Sentry. The native people-version app uses PostHog for product
+            analytics and the system's crash reporting.
+          </li>
+          <li>
+            <strong>Last active time</strong> — Recorded automatically so we can understand usage
+            and send occasional emails if you've stopped using the app.
+          </li>
+        </ul>
+
+        <h2>How we use data</h2>
+        <ul>
+          <li>Authenticate you and sync your schedule, people, tasks, and quizzes.</li>
+          <li>Show your schedule to people you accept, at the sharing level you choose.</li>
+          <li>Show their schedule to you, and let you copy a class to your own week.</li>
+          <li>Write your classes to your phone's calendar only when you turn calendar sync on.</li>
+          <li>
+            Send notifications you allow, and occasional re-engagement emails if you've stopped using
+            the app. You can ask us to stop those emails.
+          </li>
+          <li>Understand how the app is used, fix crashes, and improve reliability.</li>
+          <li>Process in-app purchases on iOS through Apple and RevenueCat.</li>
+        </ul>
+
+        <h2>Who can see your data</h2>
+        <ul>
+          <li>
+            <strong>People you accept</strong> — Only people you connect with using their exact
+            @handle can see your schedule, and only at the level you set for them:
+            <em>Subject + room</em>, <em>Subject</em>, <em>Busy</em> (time only, no class names), or
+            <em>Hidden</em> (nothing). A pending request shows only your name and @handle. There is no
+            search, no directory, and no public feed, and nothing is shared until both people accept.
+          </li>
+          <li>
+            <strong>Calendar on your phone</strong> — Events sked writes are stored in the calendar
+            you choose on your device. If that calendar syncs with Apple or Google, your device's
+            calendar settings control where those events appear.
+          </li>
+          <li>
+            <strong>Older group members</strong> — In older group-version builds, people in the same
+            group can see content shared in that group.
+          </li>
+          <li>
+            <strong>Service providers</strong> — Supabase (sked-social backend, authentication, and
+            avatar storage), InstantDB (older group data and storage), Google and Apple (sign-in),
+            Apple and RevenueCat (iOS in-app purchases), PostHog (product analytics), Sentry (crash
+            reporting for older builds), Cloudflare (legacy account deletion service), and Apple /
+            Expo push services (notifications). Each processes data under their own policies.
+          </li>
+        </ul>
+        <p>
+          We do not sell your personal information. We do not show ads and we do not collect an
+          advertising ID.
+        </p>
+
+        <h2>Security</h2>
+        <p>
+          All data is encrypted in transit using HTTPS. Server access rules restrict each account to
+          its own data and the data people choose to share with it.
+        </p>
+
+        <h2>Data retention &amp; deletion</h2>
+        <p>
+          Data stays in your account while you use sked. You can delete classes, your photo, people
+          connections, or other content in the app without deleting your account — or email us. See
+          <a href="support.html#delete-data">delete specific data</a>.
+        </p>
+        <p>There are two ways to delete your account:</p>
+        <ul>
+          <li>
+            <strong>In the app</strong> — Account → Delete account. This is immediate.
+          </li>
+          <li>
+            <strong>By email</strong> — Write to
+            <a href="mailto:mrkrphl0705@gmail.com">mrkrphl0705@gmail.com</a>. We handle email
+            requests within 30 days. You can also use our
+            <a href="delete-account.html">account deletion page</a>.
+          </li>
+        </ul>
+        <p>When you delete your account, this is what happens:</p>
+        <ul>
+          <li>
+            <strong>Sign-in account</strong> — Deleted last. Sign-in stops working.
+          </li>
+          <li>
+            <strong>Profile, @handle, push token, and Pro flag</strong> — Deleted.
+          </li>
+          <li>
+            <strong>Schedule content</strong> — Your personal class blocks, free/busy entries, and
+            the copies of your schedule shared with people you added are deleted.
+          </li>
+          <li>
+            <strong>People connections</strong> — Your pending requests, accepted people, and
+            per-person visibility settings are deleted. People you added no longer see your schedule.
+          </li>
+          <li>
+            <strong>Tasks and quizzes</strong> — Your saved tasks, reviewers, quiz questions, answers,
+            and results are deleted.
+          </li>
+          <li>
+            <strong>Profile photo and uploads</strong> — Removed from your profile. Requests to
+            delete the stored files are included with account deletion; encrypted backups and
+            third-party logs expire on their retention schedules. You can also ask us to delete
+            files while keeping your account.
+          </li>
+          <li>
+            <strong>Calendar events</strong> — Events sked wrote to your phone's calendar stay on
+            your phone until you remove them or turn calendar sync off. We do not hold a copy.
+          </li>
+          <li>
+            <strong>Older group-version data</strong> — If your account has legacy sked group data,
+            your old sked sign-in and data are deleted too. Where an older group still has other
+            members, group to-dos you wrote can stay with the group with your name removed, shared
+            blocks stay with the group, and groups are deleted when no other member remains. Email
+            us if you need help with legacy group data.
+          </li>
+        </ul>
+        <p>
+          Deleting your account does not cancel an Apple subscription. Cancel that in Apple
+          settings. Pro ends when your profile is deleted.
+        </p>
+        <p>
+          Analytics and crash data held by PostHog and Sentry is not linked to your name or email
+          and expires according to their retention policies.
+        </p>
+
+        <h2>Children</h2>
+        <p>
+          sked is intended for students (typically 13+). We do not knowingly collect data from
+          children under 13 without parental consent.
+        </p>
+
+        <h2>Changes</h2>
+        <p>We may update this policy. The "Last updated" date at the top will change when we do.</p>
+
+        <h2>Contact</h2>
+        <p>
+          Questions about privacy? See <a href="support.html">Support</a>, or email
+          <a href="mailto:mrkrphl0705@gmail.com">mrkrphl0705@gmail.com</a> to ask us to stop
+          re-engagement emails.
+        </p>
+
+        <p class="meta">App packages: app.mrkrphl.sked · app.mrkrphl.sked.tasks · app.mrkrphl.sked.quizzes</p>
+
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        &copy; sked ·
+        <a href="index.html">Home</a> ·
+        <a href="privacy.html">Privacy</a>
+      </p>
+    </footer>
+  </body>
+</html>
